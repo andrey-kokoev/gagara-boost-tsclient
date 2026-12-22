@@ -31,7 +31,7 @@
     "training",
     "duckdb"
   ],
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/node": "^25.0.3",
     "tsup": "^8.5.1",
